@@ -130,7 +130,7 @@ Return to Menu
 
 1️⃣ Clone Repository
 
-git clone https://github.com/your-username/fintrack-pro.git
+git clone https:(https://github.com/VelamalaRahul/Fin_TracK_Project/blob/main/Fintrack.py)
 
 cd fintrack-pro
 
